@@ -88,6 +88,16 @@ const PROJECTS = [
     shape: "portrait"
   },
   {
+    section: "games",
+    title: "Beef Wellington",
+    blurb: "Sear it, chop the duxelles, wrap it in prosciutto and puff pastry, and pull it out of the oven at golden brown. Then present it to Chef Martin and Chef Gil. 99% of the time they call it trash, set it in the street, and come back three seconds later in a convertible to run it over. Can you beat the 1%?",
+    tags: ["Cooking", "1% chance", "Best on phone"],
+    thumb: "assets/beef-wellington-thumb.svg",
+    play: "/games-beef-wellington/",
+    apk: "",
+    shape: "wide"
+  },
+  {
     section: "apps",
     title: "Stadium Wayfinder",
     blurb: "Pick a stadium, then get turn-by-turn directions to your section, the closest food and drinks, or a fair spot to meet a friend. 13 venues, including the United Center, Soldier Field, Wrigley, Lambeau, Fenway, MSG and SoFi.",
