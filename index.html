@@ -6,7 +6,8 @@
 <title>YakMe</title>
 <meta name="description" content="YakMe Games, YakMe Animations and YakMe Apps. Play in your browser or download for Android.">
 <meta name="theme-color" content="#02040f">
-<link rel="icon" href="assets/face.webp">
+<link rel="icon" type="image/png" href="assets/mascot-icon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/site.css">
 <style>.brand{font-size:clamp(20px,6.2vw,60px)}.stage{width:calc(var(--h)*.79)}#mascotHost svg{width:100%;height:100%;display:block;overflow:visible}#mFace{opacity:var(--fo);filter:brightness(var(--fb))}#mSkull{opacity:var(--sk)}.hero h1 .ent{display:block;font-size:.4em;letter-spacing:.32em;padding-left:.32em;margin-top:.25em;color:var(--glow)}</style>
 </head>
@@ -107,7 +108,7 @@ if(seen){entered=true;splash.style.display='none';document.body.classList.remove
 else{
   fetch('assets/mascot.svg').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{
     $('mascotHost').innerHTML=t;mascot=$('mascot');face=$('mFace');skull=$('mSkull');boot();
-  }).catch(()=>{$('mascotHost').innerHTML='<img class="face" id="face" alt="" src="assets/face.webp"><img class="skull" id="skull" alt="" src="assets/skull.webp">';face=$('face');skull=$('skull');document.querySelector('.stage').style.width='calc(var(--h)*.6)';boot();});
+  }).catch(()=>{$('mascotHost').innerHTML='<img alt="" src="assets/mascot.svg" style="width:100%;height:100%;display:block">';boot();});
 }
 
 })();
