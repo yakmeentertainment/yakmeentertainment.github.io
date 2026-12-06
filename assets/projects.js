@@ -98,6 +98,16 @@ const PROJECTS = [
     shape: "wide"
   },
   {
+    section: "games",
+    title: "Bamboo Rampage",
+    blurb: "Run, jump and roll a panda through the bamboo forest, dodging rocks, logs, thorns and low branches. Eat enough bamboo to max out your strength and the poachers show up with dart guns and nets. Then it's payback time, but every swipe burns strength, and under 25% you're back to dodging. On-screen controller for phones, keyboard on a computer.",
+    tags: ["Side-scroller", "Endless", "Phone or keyboard"],
+    thumb: "assets/bamboo-rampage-thumb.svg",
+    play: "/games-bamboo-rampage/",
+    apk: "",
+    shape: "wide"
+  },
+  {
     section: "apps",
     title: "Stadium Wayfinder",
     blurb: "Pick a stadium, then get turn-by-turn directions to your section, the closest food and drinks, or a fair spot to meet a friend. 13 venues, including the United Center, Soldier Field, Wrigley, Lambeau, Fenway, MSG and SoFi.",
