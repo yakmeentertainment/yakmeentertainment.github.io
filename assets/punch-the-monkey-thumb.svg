@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fd8ff"/><stop offset="0.55" stop-color="#c8f5a8"/><stop offset="1" stop-color="#7cc957"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <path d="M0 330 Q120 290 240 320 T480 310 T800 320 V500 H0Z" fill="#8fd16a"/>
+  <path d="M0 390 Q160 360 320 385 T640 380 T800 385 V500 H0Z" fill="#6fbf4a"/>
+  <rect x="0" y="0" width="40" height="500" fill="#7a4b25"/>
+  <rect x="760" y="0" width="40" height="500" fill="#7a4b25"/>
+  <g fill="#3f9a2c">
+    <ellipse cx="60" cy="10" rx="60" ry="28" transform="rotate(-15 60 10)"/>
+    <ellipse cx="180" cy="0" rx="55" ry="26"/>
+    <ellipse cx="330" cy="12" rx="50" ry="24" transform="rotate(20 330 12)"/>
+    <ellipse cx="480" cy="2" rx="58" ry="26"/>
+    <ellipse cx="620" cy="10" rx="54" ry="25" transform="rotate(-20 620 10)"/>
+    <ellipse cx="750" cy="4" rx="60" ry="28"/>
+  </g>
+  <g stroke="#3f8f2a" stroke-width="5" fill="none">
+    <path d="M110 0 Q118 80 112 150"/><path d="M690 0 Q680 90 688 170"/>
+  </g>
+  <g fill="#4fae34">
+    <ellipse cx="124" cy="60" rx="12" ry="6"/><ellipse cx="102" cy="110" rx="12" ry="6"/>
+    <ellipse cx="672" cy="70" rx="12" ry="6"/><ellipse cx="700" cy="130" rx="12" ry="6"/>
+  </g>
+  <!-- banana -->
+  <g transform="translate(640 360) rotate(-25)">
+    <path d="M-30 -10 A36 36 0 0 0 30 -10" stroke="#3b2412" stroke-width="20" fill="none" stroke-linecap="round"/>
+    <path d="M-30 -10 A36 36 0 0 0 30 -10" stroke="#ffd43b" stroke-width="13" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- monkey, knocked back and dizzy -->
+  <g transform="translate(470 270) rotate(14) scale(1.15 0.92)">
+    <path d="M-35 95 C-130 105 -145 15 -105 -5" stroke="#8b5a2b" stroke-width="17" fill="none" stroke-linecap="round"/>
+    <path d="M-42 55 L-95 0 M42 55 L95 0" stroke="#8b5a2b" stroke-width="20" fill="none" stroke-linecap="round"/>
+    <circle cx="-98" cy="-2" r="15" fill="#f6d6a8"/><circle cx="98" cy="-2" r="15" fill="#f6d6a8"/>
+    <ellipse cx="-30" cy="128" rx="22" ry="13" fill="#f6d6a8"/><ellipse cx="30" cy="128" rx="22" ry="13" fill="#f6d6a8"/>
+    <ellipse cx="0" cy="78" rx="58" ry="55" fill="#8b5a2b"/><ellipse cx="0" cy="85" rx="36" ry="36" fill="#f6d6a8"/>
+    <circle cx="-98" cy="-35" r="32" fill="#8b5a2b"/><circle cx="98" cy="-35" r="32" fill="#8b5a2b"/>
+    <circle cx="-98" cy="-35" r="18" fill="#f6d6a8"/><circle cx="98" cy="-35" r="18" fill="#f6d6a8"/>
+    <circle cx="0" cy="-35" r="100" fill="#8b5a2b"/>
+    <path d="M-20 -125 Q0 -165 15 -128Z" fill="#8b5a2b"/>
+    <circle cx="-32" cy="-50" r="38" fill="#f6d6a8"/><circle cx="32" cy="-50" r="38" fill="#f6d6a8"/>
+    <ellipse cx="0" cy="-10" rx="62" ry="42" fill="#f6d6a8"/>
+    <g stroke="#2a1a0e" stroke-width="7" stroke-linecap="round">
+      <path d="M-41 -61 L-19 -39 M-19 -61 L-41 -39"/><path d="M19 -61 L41 -39 M41 -61 L19 -39"/>
+    </g>
+    <circle cx="-52" cy="-15" r="10" fill="#ff7890" opacity="0.55"/><circle cx="52" cy="-15" r="10" fill="#ff7890" opacity="0.55"/>
+    <circle cx="-7" cy="-20" r="3.5" fill="#5a3518"/><circle cx="7" cy="-20" r="3.5" fill="#5a3518"/>
+    <ellipse cx="0" cy="4" rx="13" ry="15" fill="#6b2a20"/>
+  </g>
+  <!-- dizzy stars -->
+  <g fill="#ffe14d" stroke="#3b2412" stroke-width="2">
+    <path d="M430 105 l6 13 14 1 -11 9 4 14 -13 -8 -12 8 4 -14 -11 -9 14 -1z"/>
+    <path d="M520 95 l5 11 12 1 -9 8 3 12 -11 -7 -10 7 3 -12 -9 -8 12 -1z"/>
+    <path d="M585 130 l5 10 11 1 -8 7 3 11 -11 -6 -9 6 3 -11 -9 -7 11 -1z"/>
+  </g>
+  <!-- glove punching in from the left -->
+  <g transform="translate(300 240) rotate(-8)">
+    <rect x="-150" y="-22" width="90" height="44" rx="8" fill="#fff" stroke="#3b2412" stroke-width="5"/>
+    <circle cx="0" cy="0" r="62" fill="#e63946" stroke="#3b2412" stroke-width="5"/>
+    <circle cx="-22" cy="52" r="24" fill="#e63946" stroke="#3b2412" stroke-width="5"/>
+    <circle cx="15" cy="-24" r="14" fill="#fff" opacity="0.55"/>
+  </g>
+  <g stroke="#fff" stroke-width="6" stroke-linecap="round" opacity="0.85">
+    <path d="M90 190 H160"/><path d="M70 240 H150"/><path d="M95 290 H165"/>
+  </g>
+  <!-- burst -->
+  <g transform="translate(375 180)">
+    <path d="M0 -55 L14 -20 L50 -30 L26 0 L52 28 L14 20 L0 55 L-14 20 L-52 28 L-26 0 L-50 -30 L-14 -20Z" fill="#ffe14d" stroke="#3b2412" stroke-width="4"/>
+  </g>
+  <text x="200" y="110" font-family="Lilita One, Arial Black, sans-serif" font-size="78" fill="#ffe14d" stroke="#3b2412" stroke-width="7" paint-order="stroke" transform="rotate(-10 200 110)">POW!</text>
+</svg>

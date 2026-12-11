@@ -108,6 +108,16 @@ const PROJECTS = [
     shape: "wide"
   },
   {
+    section: "games",
+    title: "Punch the Monkey",
+    blurb: "A cute little monkey is loose in the jungle and he will not hold still. Tap him to punch him, chain hits for a combo multiplier, and fill the meter for a Super punch that never misses. Whiff and you lose a second off the 45-second clock, but punching a banana buys you three more. Tap on a phone, or aim and swing with the keyboard.",
+    tags: ["Tapping", "45-second rounds", "Phone or keyboard"],
+    thumb: "assets/punch-the-monkey-thumb.svg",
+    play: "/games-punch-the-monkey/",
+    apk: "",
+    shape: "wide"
+  },
+  {
     section: "apps",
     title: "Stadium Wayfinder",
     blurb: "Pick a stadium, then get turn-by-turn directions to your section, the closest food and drinks, or a fair spot to meet a friend. 13 venues, including the United Center, Soldier Field, Wrigley, Lambeau, Fenway, MSG and SoFi.",
