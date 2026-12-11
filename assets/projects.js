@@ -118,6 +118,16 @@ const PROJECTS = [
     shape: "wide"
   },
   {
+    section: "games",
+    title: "Boom Town",
+    blurb: "You've got a bazooka and a whole city at sunset. Blow up cars, drop buildings, knock the bridge into the river and swat police helicopters out of the sky. Every boom fills the police meter, and at 100% you're busted. When a cop yells FREEZE, smash NO! and run for it to knock the meter back down. Tap to shoot on a phone, or aim with the keyboard.",
+    tags: ["Arcade shooter", "Endless", "Phone or keyboard"],
+    thumb: "assets/boom-town-thumb.svg",
+    play: "/games-boom-town/",
+    apk: "",
+    shape: "wide"
+  },
+  {
     section: "apps",
     title: "Stadium Wayfinder",
     blurb: "Pick a stadium, then get turn-by-turn directions to your section, the closest food and drinks, or a fair spot to meet a friend. 13 venues, including the United Center, Soldier Field, Wrigley, Lambeau, Fenway, MSG and SoFi.",
