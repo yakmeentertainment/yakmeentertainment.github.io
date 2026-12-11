@@ -110,7 +110,7 @@ const PROJECTS = [
   {
     section: "games",
     title: "Punch the Monkey",
-    blurb: "A cute little monkey is loose in the jungle and he will not hold still. Tap him to punch him, chain hits for a combo multiplier, and fill the meter for a Super punch that never misses. Whiff and you lose a second off the 45-second clock, but punching a banana buys you three more. Tap on a phone, or aim and swing with the keyboard.",
+    blurb: "Punch is a cute little monkey loose in the jungle, and all he wants is a hug. Problem is, he will not hold still. Tap him to squeeze him, chain hugs for a combo multiplier, and fill the meter for a Big Hug that never misses. Miss and you lose a second off the 45-second clock, but tapping a banana buys you three more. Tap on a phone, or aim with the keyboard.",
     tags: ["Tapping", "45-second rounds", "Phone or keyboard"],
     thumb: "assets/punch-the-monkey-thumb.svg",
     play: "/games-punch-the-monkey/",
