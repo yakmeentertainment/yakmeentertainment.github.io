@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fd6f0"/><stop offset="1" stop-color="#eef8f0"/></linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <circle cx="690" cy="80" r="46" fill="#ffd84a"/>
+  <g fill="#fff"><circle cx="110" cy="70" r="24"/><circle cx="140" cy="58" r="30"/><circle cx="174" cy="70" r="22"/><circle cx="420" cy="50" r="18"/><circle cx="444" cy="40" r="24"/><circle cx="470" cy="50" r="17"/></g>
+  <path d="M0 360 Q240 290 470 350 Q640 310 800 340 L800 500 L0 500Z" fill="#9fd68c"/>
+  <rect y="420" width="800" height="80" fill="#5aa85a"/>
+  <!-- stems -->
+  <g stroke="#2f7d4f" stroke-width="10" stroke-linecap="round" fill="none">
+    <path d="M110 440 Q104 330 116 230"/><path d="M290 440 Q296 360 286 300"/><path d="M500 440 Q494 320 506 190"/><path d="M690 440 Q696 380 686 330"/>
+  </g>
+  <g fill="#3f9a5c"><ellipse cx="128" cy="350" rx="22" ry="10" transform="rotate(-25 128 350)"/><ellipse cx="90" cy="380" rx="22" ry="10" transform="rotate(25 90 380)"/><ellipse cx="520" cy="330" rx="24" ry="10" transform="rotate(-25 520 330)"/><ellipse cx="480" cy="370" rx="24" ry="10" transform="rotate(25 480 370)"/><ellipse cx="304" cy="380" rx="20" ry="9" transform="rotate(-25 304 380)"/><ellipse cx="706" cy="400" rx="18" ry="8" transform="rotate(-25 706 400)"/></g>
+  <!-- sunflower (memory) -->
+  <g transform="translate(116 230)" fill="#f4c430">
+    <g id="p8"><ellipse cx="36" cy="0" rx="26" ry="14"/><ellipse cx="-36" cy="0" rx="26" ry="14"/><ellipse cx="0" cy="36" rx="14" ry="26"/><ellipse cx="0" cy="-36" rx="14" ry="26"/></g>
+    <use href="#p8" transform="rotate(45)"/><circle r="26" fill="#7a4a1e"/>
+  </g>
+  <!-- red (focus) -->
+  <g transform="translate(286 300)" fill="#ff6b6b"><use href="#p8" transform="scale(.7)"/><use href="#p8" transform="rotate(45) scale(.7)"/><circle r="18" fill="#ffd84a"/></g>
+  <!-- daisy (logic) -->
+  <g transform="translate(506 190)" fill="#ffffff" stroke="#d8d2bf" stroke-width="2"><use href="#p8" transform="scale(1.1)"/><use href="#p8" transform="rotate(45) scale(1.1)"/><circle r="28" fill="#f4b400" stroke="none"/></g>
+  <!-- lavender (speed) -->
+  <g transform="translate(686 330)" fill="#a98bff"><use href="#p8" transform="scale(.6)"/><use href="#p8" transform="rotate(45) scale(.6)"/><circle r="15" fill="#ffe9a8"/></g>
+  <!-- singing bird on the sunflower path -->
+  <g transform="translate(210 150)">
+    <ellipse cx="0" cy="0" rx="42" ry="32" fill="#3d8bfd"/>
+    <circle cx="30" cy="-24" r="22" fill="#3d8bfd"/>
+    <path d="M-30 -4 Q-70 -30 -76 6 Q-50 10 -30 8Z" fill="#2a6fd6"/>
+    <path d="M-10 -6 Q10 -34 26 -4 Q8 10 -10 -6Z" fill="#2a6fd6"/>
+    <circle cx="38" cy="-28" r="5" fill="#1d1d1d"/><circle cx="40" cy="-30" r="1.8" fill="#fff"/>
+    <path d="M50 -24 L74 -30 L52 -14Z" fill="#f4a020"/>
+    <path d="M-6 30 l-6 16 M10 30 l6 16" stroke="#f4a020" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g fill="#2f7d4f" font-family="Arial, sans-serif" font-weight="900">
+    <text x="300" y="110" font-size="42">♪</text><text x="340" y="80" font-size="34">♫</text><text x="296" y="66" font-size="26">♪</text>
+  </g>
+  <!-- bee mid-dash -->
+  <g transform="translate(600 210) rotate(-12)">
+    <path d="M-120 20 Q-80 0 -60 10" stroke="#ffffff" stroke-width="6" stroke-linecap="round" fill="none" opacity=".9"/>
+    <path d="M-110 44 Q-80 30 -60 34" stroke="#ffffff" stroke-width="6" stroke-linecap="round" fill="none" opacity=".7"/>
+    <ellipse cx="-8" cy="-30" rx="22" ry="30" fill="#e9f6ff" stroke="#9cc7e0" stroke-width="3" transform="rotate(-25 -8 -30)"/>
+    <ellipse cx="16" cy="-30" rx="18" ry="26" fill="#e9f6ff" stroke="#9cc7e0" stroke-width="3" transform="rotate(20 16 -30)"/>
+    <ellipse cx="0" cy="12" rx="50" ry="34" fill="#ffc928"/>
+    <path d="M-22 -18 Q-28 12 -22 42 M2 -22 Q-4 12 2 46 M26 -18 Q20 12 26 42" stroke="#2b2118" stroke-width="12" fill="none"/>
+    <circle cx="50" cy="4" r="22" fill="#2b2118"/>
+    <circle cx="58" cy="-2" r="6" fill="#fff"/><circle cx="60" cy="-2" r="3" fill="#000"/>
+    <path d="M-50 12 L-66 16 L-50 22Z" fill="#2b2118"/>
+  </g>
+  <text x="560" y="300" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="46" fill="#ffd84a" stroke="#23312a" stroke-width="6" paint-order="stroke" transform="rotate(-8 560 300)">BZZ!</text>
+</svg>

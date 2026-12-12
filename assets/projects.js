@@ -128,6 +128,16 @@ const PROJECTS = [
     shape: "wide"
   },
   {
+    section: "games",
+    title: "Brain Garden",
+    blurb: "Four quick brain games, about four minutes a day. Repeat the birds' song, pick the paint color and not the word, crack number patterns, and swat bees while letting butterflies fly by. Every score grows a flower in your garden, and My Progress keeps track day to day. Big buttons, a relaxed-pace mode, and tap or keyboard controls. Made for Mom and Dad, but go ahead and challenge them.",
+    tags: ["Brain training", "4 mini-games", "Phone or keyboard"],
+    thumb: "assets/brain-garden-thumb.svg",
+    play: "/games-brain-garden/",
+    apk: "",
+    shape: "portrait"
+  },
+  {
     section: "apps",
     title: "Stadium Wayfinder",
     blurb: "Pick a stadium, then get turn-by-turn directions to your section, the closest food and drinks, or a fair spot to meet a friend. 13 venues, including the United Center, Soldier Field, Wrigley, Lambeau, Fenway, MSG and SoFi.",
