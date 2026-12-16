@@ -138,6 +138,16 @@ const PROJECTS = [
     shape: "portrait"
   },
   {
+    section: "games",
+    title: "Get Outta the Pool!",
+    blurb: "Tony and Gil are hogging the kiddie pool, and their little sister Tina wants in. Grab rubber snakes, ice buckets and candy bars, prank both brothers out of the water, and hide before they spot you. Run out of time or get caught three times and the chase is on. On-screen controller for phones, keyboard on a computer.",
+    tags: ["Stealth pranks", "Endless days", "Phone or keyboard"],
+    thumb: "assets/get-outta-the-pool-thumb.jpg",
+    play: "/games-get-outta-the-pool/",
+    apk: "",
+    shape: "portrait"
+  },
+  {
     section: "apps",
     title: "Stadium Wayfinder",
     blurb: "Pick a stadium, then get turn-by-turn directions to your section, the closest food and drinks, or a fair spot to meet a friend. 13 venues, including the United Center, Soldier Field, Wrigley, Lambeau, Fenway, MSG and SoFi.",
