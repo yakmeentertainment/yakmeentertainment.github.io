@@ -148,6 +148,16 @@ const PROJECTS = [
     shape: "portrait"
   },
   {
+    section: "games",
+    title: "Georgie the Sloth",
+    blurb: "Georgie the sloth has to swing his way home, tree to tree and branch to branch. Watch out: pale, cracked branches snap a second after you grab them, and eagles swoop through the gaps. Munch leaves, mangoes and flowers to earn extra lives, and get through five forests with your three lives. D-pad and jump button on a phone, arrow keys on a computer.",
+    tags: ["Platformer", "5 levels", "Phone or keyboard"],
+    thumb: "assets/georgie-the-sloth-thumb.svg",
+    play: "/games-georgie-the-sloth/",
+    apk: "",
+    shape: "wide"
+  },
+  {
     section: "apps",
     title: "Stadium Wayfinder",
     blurb: "Pick a stadium, then get turn-by-turn directions to your section, the closest food and drinks, or a fair spot to meet a friend. 13 venues, including the United Center, Soldier Field, Wrigley, Lambeau, Fenway, MSG and SoFi.",
